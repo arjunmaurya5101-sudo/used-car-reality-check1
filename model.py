@@ -19,7 +19,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 
-from . import data as D
+import data as D
 
 MODEL_PATH = D.ROOT / "models" / "price_model.joblib"
 LOW_Q, HIGH_Q = 0.10, 0.90
