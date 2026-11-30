@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.pytest_cache/
+# trained model is rebuilt automatically on first run (avoids scikit-learn version mismatches)
+models/*.joblib
