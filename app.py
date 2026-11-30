@@ -6,7 +6,7 @@ import data as D
 import maintenance as MT
 import model as M
 import red_flags as R
-import inr
+utils import inr
 
 st.set_page_config(page_title="Used-Car Reality Check", page_icon="🚗", layout="wide")
 
