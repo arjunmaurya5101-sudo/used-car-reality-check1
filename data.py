@@ -90,7 +90,7 @@ def load_training_data(path: Path = DATA_PATH) -> tuple[pd.DataFrame, str]:
     """Return (clean raw dataframe, source) where source is 'real' or 'synthetic'."""
     if Path(path).exists():
         return clean(pd.read_csv(path)), "real"
-    from .synthetic import generate
+    from synthetic import generate
 
     return clean(generate()), "synthetic"
 
