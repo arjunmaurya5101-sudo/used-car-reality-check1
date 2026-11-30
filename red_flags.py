@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from .utils import inr
+import inr
 
 PENALTY = {"high": 25, "medium": 12, "low": 5, "ok": 0}
 
