@@ -2,11 +2,11 @@
 import pandas as pd
 import streamlit as st
 
-from import data as D
-from import maintenance as MT
-from import model as M
-from import red_flags as R
-from import inr
+import data as D
+import maintenance as MT
+import model as M
+import red_flags as R
+import inr
 
 st.set_page_config(page_title="Used-Car Reality Check", page_icon="🚗", layout="wide")
 
